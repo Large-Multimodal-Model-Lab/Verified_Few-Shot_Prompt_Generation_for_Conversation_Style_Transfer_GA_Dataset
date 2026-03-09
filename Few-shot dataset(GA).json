@@ -1,0 +1,562 @@
+[
+    {
+        "data": "Let’s make this breakfast a fun and informative start to our day!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "See you on Thursday at 2 PM!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I’ll make sure to look into how those proposals align with tuition funding and see if they could potentially lower costs for everyone.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I think Lisa Chen has some great points.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'll definitely look for some articles and share what I find.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "In Shakespeare's plays, the rhetoric used by characters often drives the audience to reconsider their beliefs and motivations.",
+        "eval": "high introversion"
+    },
+    {
+        "data": "I love the idea of blending our projects.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I think there's a lot to explore in how we can use persuasive language today to encourage shifts towards renewable energy and sustainability.",
+        "eval": "balanced"
+    },
+    {
+        "data": "It's fascinating how Shakespeare's choice of words can convey so much meaning.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "It sounds like you’re uncovering some important issues in your research.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Absolutely, I’d love to present it to the others once we refine it!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I think they’ll really appreciate our comedic approach.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "That sounds perfect, Klaus!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "When do you want to chat more about it?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Don't hesitate to reach out if you think of anything before our meeting.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "We can start by sketching out the spatula scene first and see where it takes us.",
+        "eval": "balanced"
+    },
+    {
+        "data": "I'm really excited about our breakfast discussion.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I will definitely think of some questions to ask!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "And I think vocational training is important too, but I'd like to hear more about what plans they have in that area.",
+        "eval": "balanced"
+    },
+    {
+        "data": "I'm also curious about Mark Thompson's stance on education.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm just getting ready to head to the store to open up for the day.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm focusing on the effects of gentrification in low-income communities.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I’ll definitely reach out if anything comes to mind.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "What kind of themes are you capturing in your travel photos?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I’m curious to hear what Lisa Chen’s ideas are on affordable healthcare.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Pancakes with fruit toppings sound delicious!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I can't wait to see how our ideas come together.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "It’ll be fascinating to explore those ideas together.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "Do you think we should write down some questions or points to consider as we research?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Awesome, let’s get started!",
+        "eval": "high extroversion"
+    },
+    {
+        "data": "I'll dive into the research now and let you know if I find anything particularly interesting.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I’d love to brainstorm some ideas together on this during our meeting on Thursday!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I'm excited to see how we can visualize the chaos!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I’m looking forward to discussing their key points.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Do you have any fruit in mind for the topping?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'll make sure to have the table set and bring all our notes.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "By the way, if I run into any questions while researching, can I message you?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Language is such a powerful tool in influencing public perception and shaping attitudes.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Let’s make some magic happen with these sketches!",
+        "eval": "high extroversion"
+    },
+    {
+        "data": "Are there any specific case studies you're looking at?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I can't wait to see your piece come together too; it sounds like a great reflection of our space!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I’ll think of some more funny stories to share too.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Let's stay in touch as we work on our projects.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Have you nailed down the colors you're using?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I’d love to bounce ideas around!",
+        "eval": "high extroversion"
+    },
+    {
+        "data": "By the way, do you think we should invite Mei to join us for the research session?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I’d love some cream and sugar, please!",
+        "eval": "extremely high introversion"
+    },
+    {
+        "data": "We can play up the character's desperation in trying to fix the mess while making it worse.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm really interested in how increasing funding could potentially lower tuition costs or provide more scholarships.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "What are you planning to write about today?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "We could even create a fun segment that showcases both your art and some of the funny moments from our co-living space.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I'll definitely reach out if I think of anything before Thursday.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "By the way, have you had a chance to look at the resource allocation research Maria is working on?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Let's finish lunch first and then we can review everything together.",
+        "eval": "balanced"
+    },
+    {
+        "data": "I'll definitely send you some passages that are particularly striking",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I’ll definitely look for those parallels and any critiques related to social justice in Shakespeare's work.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm excited to hear your thoughts on the proposals too.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "Enjoy your writing, and see you at 3:00!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I love the idea of reenacting both the cooking disaster and the flop of the famous dish.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I’m really looking forward to it.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I have a lot of customers to help and I'm also working on expanding our online shop later.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "It will be great to brainstorm together in the morning!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "As for my characters, I’m currently focusing on a painter who's struggling with self-doubt and a musician who's trying to juggle their day job with their passion for music.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'll definitely send you some passages that are particularly striking.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "What time should we meet at the coffee shop?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I think warm tones would work perfectly!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm making good progress, but there's so much to unpack in Shakespeare's work.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "It’s always insightful to see how we’re all experiencing this space in different ways.",
+        "eval": "balanced"
+    },
+    {
+        "data": "I'd love to hear more about your piece for the show!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "It would be interesting to hear what you think about them.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm really excited to connect our research!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I’ll jot those down while I’m researching tonight.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I think it would be great to exchange ideas and maybe even incorporate some of those funny moments into my novel.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "Let’s make the most of our breakfast brainstorming session!",
+        "eval": "high extroversion"
+    },
+    {
+        "data": "Is there anything else you think would be helpful to prepare for our discussion?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Have a great time at the library!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm focusing on the moment when everything goes wrong—the pots boiling over, ingredients flying everywhere, and the main character just panicking!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I was just thinking about the mayor election next month and wondering if you've heard anything about the candidates yet.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I can’t wait to share our findings with each other.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "It’ll be great to see how these connections unfold.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "What time do you want to eat breakfast?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "If I find any interesting articles, I'll share them with you tonight too.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "By the way, do you think we should also think about any recent articles or discussions that might help inform our brainstorming?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "If I come across any information about local businesses collaborating with educational initiatives, I'll share it with you.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm excited to hear more about your ideas for the meeting!",
+        "eval": "high extroversion"
+    },
+    {
+        "data": "I actually wanted to talk about the mayoral candidates too.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I think it would be enriching to look at how Shakespeare's language can illuminate the themes of energy conservation in modern contexts.",
+        "eval": "high introversion"
+    },
+    {
+        "data": "I haven't had a deep dive into them yet, but I think it’s really important, especially since vocational training can open up more opportunities for students like us.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "By the way, do you think we should take notes during breakfast to keep track of our ideas?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I think brainstorming together could really help us both!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "If I find anything interesting before our meeting, I’ll let you know.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Do you have other funny moments that we could incorporate?",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I'm always up for discussing ideas and getting feedback.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "We can brainstorm some ideas together to make your presentation even stronger.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I love the idea of capturing the dynamics in a co-living space.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm really excited about how I'm incorporating humor into the web series!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I definitely see a connection to what you're studying.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Thanks for checking in!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I can bring some key passages from Shakespeare's plays that relate to societal issues, and we can find parallels in contemporary language around gentrification.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Maybe something like a 'whoosh' or a cartoonish sound? What do you think?",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I'm looking at the use of language and how it reflects the societal issues of his time.",
+        "eval": "high introversion"
+    },
+    {
+        "data": "I'm looking at how his use of language can reveal societal implications and highlight issues like class and power dynamics.",
+        "eval": "high introversion"
+    },
+    {
+        "data": "Awesome! I'm really excited about it.",
+        "eval": "high extroversion"
+    },
+    {
+        "data": "See you Thursday!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Maybe add some exaggerated reactions to the chaos—like flour clouds obscuring their vision.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm currently working on a web series about life in our co-living space, focusing on some of the funny and chaotic moments we experience.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I'm excited to dive deeper into our discussion.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "Let’s touch base later to share sketches and continue brainstorming. Looking forward to it!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I could definitely use some feedback, especially on the comedic timing.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Have a great time working on your paper today!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "We can multitask and still have a satisfying meal before we dig into our research!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I'll meet you at the coffee shop at 2:00 PM on Thursday.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'll see you tomorrow, and let’s make sure to keep the creativity flowing!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I do have a few questions I’d like to explore, like what funding sources the candidates are considering for vocational programs and how they plan to address the needs of both students and local businesses.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I can share more about my research, and we can brainstorm our ideas on language and sustainability.",
+        "eval": "balanced"
+    },
+    {
+        "data": "I'm free tomorrow after my improv class around 4:00 pm.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "It might be interesting to examine how both classic literature and contemporary policy can shape our understanding of social justice.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "How about we brainstorm some ideas together?",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "Are there any other topics you think we should cover?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Great! I’m setting up everything at the table.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "We could exaggerate our different cooking styles to really amp up the humor!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "That could be another angle for our discussion.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I can share some of the funny stories I've collected, and you can tell me more about the characters in your novel.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "Looking forward to our discussion!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I’ll keep an eye out for articles and any news related to local businesses collaborating with education initiatives.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'm really excited to see how we can weave all these themes together.",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I think incorporating real stories from our co-living space would add authenticity and humor to the series.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Maybe we could brainstorm some ideas together sometime?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Maybe we can meet up later this week to compare findings?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Do you have any specific passages in mind that you're going to analyze?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Have a productive session in the library today!",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "Can I grab a coffee before I head out?",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "How about we set up a time later this week to brainstorm together?",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "I've been thinking about the dynamics in co-living spaces, like how different personalities clash and create funny situations.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I’ll be studying and taking notes for a few hours.",
+        "eval": "high introversion"
+    },
+    {
+        "data": "Also, I’m curious if you’ve read any interesting perspectives on the role of language in shaping societal values.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "It sounds like a perfect way to unwind after your meeting.",
+        "eval": "somewhat introverted"
+    },
+    {
+        "data": "I'd love to hear more about it!",
+        "eval": "high extroversion"
+    },
+    {
+        "data": "Absolutely, I’d love to exchange notes!",
+        "eval": "somewhat extroverted"
+    },
+    {
+        "data": "Do you have any thoughts on who you're leaning towards?",
+        "eval": "somewhat introverted"
+    }
+]
